@@ -1,0 +1,2 @@
+Add:
+web:gunicorn NEWDJANGO2026.wsgi:application
