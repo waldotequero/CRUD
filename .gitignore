@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Django
+*.log
+*.pot
+*.pyc
+*.pyo
+*.pyd
+
+# Environment
+.env
+venv/
+env/
+myenv/
+
+# Database
+db.sqlite3
+
+# Static files
+static-files/
+media/
+
+# VS Code
+.vscode/

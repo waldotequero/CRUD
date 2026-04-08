@@ -1,0 +1,1 @@
+web: gunicorn newdjango2026.wsgi:application
